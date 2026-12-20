@@ -1,0 +1,21 @@
+{
+  "canisters": {
+    "hive_purge_leaderboard": {
+      "type": "motoko",
+      "main": "src/hive_purge_leaderboard/main.mo"
+    },
+    "hive_purge_frontend": {
+      "type": "assets",
+      "source": ["src/hive_purge_frontend/dist"],
+      "dependencies": ["hive_purge_leaderboard"]
+    }
+  },
+  "defaults": {
+    "build": {
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
+

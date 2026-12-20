@@ -1,0 +1,6 @@
+{
+  "network": "local",
+  "leaderboardCanisterId": "<hive_purge_leaderboard canister id>",
+  "frontendCanisterId": "<hive_purge_frontend canister id>"
+}
+

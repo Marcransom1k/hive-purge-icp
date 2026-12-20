@@ -1,0 +1,21 @@
+# dfx build output and local replica state
+.dfx/
+.env
+canister_ids.json
+
+# dependencies
+node_modules/
+
+# secrets / local env
+.env.*
+!.env.example
+*.pem
+
+# logs and temp files
+*.log
+*.tmp
+.DS_Store
+
+# generated per deployment (see scripts/write-icp-config.sh)
+src/hive_purge_frontend/dist/icp-config.json
+

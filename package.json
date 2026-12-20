@@ -1,0 +1,16 @@
+{
+  "name": "hive-purge-icp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hive Purge (grimdark browser FPS) on the Internet Computer with a persistent Motoko on-chain leaderboard.",
+  "scripts": {
+    "build": "node -e \"console.log('Frontend assets are prebuilt in src/hive_purge_frontend/dist (run npm run build:ui to rebuild the leaderboard bundle).')\"",
+    "install:ui": "npm --prefix leaderboard-ui install",
+    "build:ui": "npm --prefix leaderboard-ui run build",
+    "config": "bash scripts/write-icp-config.sh local",
+    "config:ic": "bash scripts/write-icp-config.sh ic",
+    "check": "node scripts/node_check.mjs"
+  },
+  "license": "UNLICENSED"
+}
+
